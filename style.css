@@ -1,0 +1,29 @@
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+body {
+  background-color: lightyellow;
+  font-family: "arial", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+h2 {
+  color: darkgreen;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: darkblue;
+  color: white;
+  text-decoration: none;
+
+}
+
+.button:hover {
+  background-color: purple;
+}
